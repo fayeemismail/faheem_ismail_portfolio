@@ -4,9 +4,9 @@ import { useIntersection } from '../hooks/useIntersection';
 
 const EXPERIENCES = [
   {
-    id: 'ainorax',
+    id: 'myskilldb',
     role: 'Full-Stack Developer',
-    company: 'Ainorax',
+    company: 'MySkillDB',
     location: 'Palakkad, Kerala',
     period: '2026 — Present',
     isCurrent: true,
